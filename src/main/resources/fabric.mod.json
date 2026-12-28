@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "anglepick",
+  "version": "1.0.0",
+  "name": "AnglePick",
+  "description": "Save viewing angles and snap to them.",
+  "environment": "client",
+  "entrypoints": { "client": ["anglepick.AnglePick"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
